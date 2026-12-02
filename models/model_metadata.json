@@ -1,0 +1,40 @@
+{
+  "model": "ColumnTransformer(log1p Frequency/Monetary, clip DaysVsPromise) -> StandardScaler -> KMeans",
+  "features": [
+    "Recency",
+    "Frequency",
+    "Monetary",
+    "AvgReview",
+    "DaysVsPromise",
+    "Installments"
+  ],
+  "k": 5,
+  "random_state": 42,
+  "n_init": 20,
+  "snapshot_date": "2018-09-01",
+  "days_vs_promise_clip": [
+    -34.21,
+    18.853
+  ],
+  "n_customers": 93096,
+  "segments": {
+    "0": "Repeat Loyalists",
+    "1": "Let-Down Customers",
+    "2": "Big-Ticket Instalment Buyers",
+    "4": "Recent Happy One-Timers",
+    "3": "Dormant Happy One-Timers"
+  },
+  "actions": {
+    "Big-Ticket Instalment Buyers": "Protect: interest-free instalments on related high-value categories; priority delivery promise.",
+    "Recent Happy One-Timers": "Convert: second-purchase offer within 30\u201360 days of delivery, personalised by category.",
+    "Dormant Happy One-Timers": "Reactivate cheaply: email/app only, seasonal moments (Black Friday); no paid media.",
+    "Let-Down Customers": "Recover: proactive apology + voucher when an order is late; fix seller/carrier routes behind delays.",
+    "Repeat Loyalists": "Reward & learn: loyalty perks; study their categories/regions to find look-alikes."
+  },
+  "versions": {
+    "python_scikit_learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  }
+}
