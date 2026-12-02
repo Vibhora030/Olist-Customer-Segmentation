@@ -1,0 +1,4 @@
+name,Recency,Frequency,Monetary,AvgReview,DaysVsPromise,Installments,predicted_segment,recommended_action
+"A: bought a R$900 TV in 10x, on time, 5★",40,1,900,5,-9,10,Big-Ticket Instalment Buyers,Protect: interest-free instalments on related high-value categories; priority delivery promise.
+"B: R$120 order arrived 12 days late, 1★",60,1,120,1,12,2,Let-Down Customers,Recover: proactive apology + voucher when an order is late; fix seller/carrier routes behind delays.
+"C: three orders, R$450 total, happy",30,3,450,5,-10,2,Repeat Loyalists,Reward & learn: loyalty perks; study their categories/regions to find look-alikes.
